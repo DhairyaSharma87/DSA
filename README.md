@@ -20,6 +20,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/DhairyaSharma87/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DhairyaSharma87/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/DhairyaSharma87/DSA/tree/master/0485-max-consecutive-ones) |
+| [0491-non-decreasing-subsequences](https://github.com/DhairyaSharma87/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0977-squares-of-a-sorted-array](https://github.com/DhairyaSharma87/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/DhairyaSharma87/DSA/tree/master/1089-duplicate-zeros) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/DhairyaSharma87/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -61,6 +62,7 @@
 | [0217-contains-duplicate](https://github.com/DhairyaSharma87/DSA/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/DhairyaSharma87/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DhairyaSharma87/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0491-non-decreasing-subsequences](https://github.com/DhairyaSharma87/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/DhairyaSharma87/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Sorting
 |  |
@@ -75,6 +77,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/DhairyaSharma87/DSA/tree/master/0136-single-number) |
+| [0491-non-decreasing-subsequences](https://github.com/DhairyaSharma87/DSA/tree/master/0491-non-decreasing-subsequences) |
 ## Binary Search
 |  |
 | ------- |
@@ -86,4 +89,8 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/DhairyaSharma87/DSA/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/DhairyaSharma87/DSA/tree/master/0048-rotate-image) |
+## Backtracking
+|  |
+| ------- |
+| [0491-non-decreasing-subsequences](https://github.com/DhairyaSharma87/DSA/tree/master/0491-non-decreasing-subsequences) |
 <!---LeetCode Topics End-->
